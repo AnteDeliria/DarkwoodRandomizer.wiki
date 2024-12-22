@@ -44,54 +44,54 @@
 |  | Painting from 1979 | grannyPainting_04 |
 |  | Painting from 1975 | grannyPainting_05 |
 |  | Head | head_nighttrader_01 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Photo | hunter_photo_1 |
+|  | Electronic game | jajeczka_wilk |
+|  | Jar | jar_epilogue |
+|  | Jar with a sample | jar_roadToHome |
+|  | Weird book | journal_clone |
+|  | Ration stamps | kartkiEkspedycja |
+|  | Old cassette | kasetaZniszczona |
+|  | Chestnut doll | kasztaniak |
+|  | Photographic film | klisza |
+|  | Empty jar | kremCzekoladowy |
+|  | Cross | krzyzyk_01 |
+|  | Chestnut man | lesnyLudek |
+|  | Lottery ticket | lotto |
+|  | "Motorcycle" magazine | magazynMotor_01 |
+|  | "Gentleman" magazine | magazynPan_01 |
+|  | "Flicker" magazine | magazynPlomyk_01 |
+|  | Meat grinder | maszynaDoMiesa |
+|  | Dog tag | medalion_brother |
+|  | Old dog tag | medalion_brother_02 |
+|  | Bag | medical_bag_burned_01 |
+|  | medical_tools_01_name | medical_tools_01 |
+|  | Medical tools | medical_tools_02 |
+|  | Notepad | notatnik_doktora_01 |
+|  | Doctor's note #1 | notatnik_doktora_01_ch2_01 |
+|  | Doctor's note #2 | notatnik_doktora_01_ch2_02 |
+|  | Doctor's note #3 | notatnik_doktora_01_ch2_03 |
+|  | Doctor's note #4 | notatnik_doktora_01_ch2_04 |
+|  | Doctor's note #5 | notatnik_doktora_01_ch2_05 |
+|  | Doctor's note #6 | notatnik_doktora_01_ch2_06 |
+|  | Doctor's instructions #1 | notatnik_doktora_01_notka_01 |
+|  | Doctor's instructions #2 | notatnik_doktora_01_notka_02 |
+|  | Doctor's instructions #3 | notatnik_doktora_01_notka_03 |
+|  | Code | notatnik_doktora_01_notka_kod |
+|  | Notepad | notatnik_doktora_01_swamp_01 |
+|  | Burned page with a map. | notatnik_doktora_burnedMap |
+|  | Note from the burned house | note_burnedHouse_01 |
+|  | Note | note_elephant_door |
+|  | Child's drawing | note_elephant_picture |
+|  | Postcard with a portrait of a man. | note_gagarin |
+|  | Note | note_gate_meadowForest_01 |
+|  | Generator note | note_generator |
+|  | Note | note_hideout_swamp_01 |
+|  | Bloodied journal | note_journal_bloody |
+|  | Torn page from a journal #1 | note_kapelusznik_01 |
+|  | Torn page from a journal #2 | note_kapelusznik_02 |
+|  | Torn page from a journal #3 | note_kapelusznik_03 |
+|  | Note - desertion #1 | note_macius_1 |
+|  | Note - desertion #2 | note_macius_2 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
