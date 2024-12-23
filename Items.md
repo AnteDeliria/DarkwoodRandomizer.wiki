@@ -292,51 +292,51 @@
 |  | Wire | wire |
 |  | Board | wood |
 |  | Wooden logs | woodLog |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Antlers | antler |
+|  | Tree bark | bark_01 |
+|  | Warm blanket | blanket_sister |
+|  | Bone | bone |
+|  | Bucket | bucket |
+|  | Cassette tape | cassette |
+|  | Chewed-up cassette | cassette_dream_tut |
+|  | chemical_bottle_01_name | chemical_bottle_01 |
+|  | Chicken head | chicken_head |
+|  | Cross | cross_01 |
+|  | Gas mask | gasmask |
+|  | Partly digested ear | gps_ear |
+|  | Partly digested finger | gps_finger |
+|  | Partly digested nose | gps_nose |
+|  | Hammer | hammer |
+|  | Arm | humanArm_01 |
+|  | Ear | humanEar_01 |
+|  | Finger | humanFinger_01 |
+|  | Leg | humanLeg_01 |
+|  | Ice | ice_01 |
+|  | kebab_name | kebab |
+|  | Underground key | key_bunker_01_maskFamily |
+|  | The Wolf's gift | kupaWilka |
+|  | Lockpick | lockpick |
+|  | Rotten mushroom | mushroom_rotten |
+|  | My medical bag | old_medical_bag |
+|  | Pig head | pigHead |
+|  | Bike bell | porterWhistle |
+|  | Recipe | recipe |
+|  | Ring | ring2 |
+|  | Wedding ring | ring_wedding |
+|  | Wedding ring | ring_wedding_babahunter |
+|  | Wedding ring | ring_wedding_babahunterCopy |
+|  | Rubber boots | rubberBoots |
+|  | Broken scalpel | scalpel |
+|  | Shiny stone | shiny_rock |
+|  | A shiny object | shiny_rock_cross |
+|  | Weird stone | stone_weird_01 |
+|  | Sweater | sweater |
+|  | . | teddyBear |
+|  | . | tooth |
+|  | Toy | toy_rocket |
+|  | Small wheels | wheelsSmall |
+|  | Camera | zenit |
+|  | Camera | zenit_mud |
 |  |  |  |
 |  |  |  |
 |  |  |  |
