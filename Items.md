@@ -268,6 +268,36 @@
 |  | Map | map_radioTower |
 |  | Map | map_trainWreck |
 |  | Map | map_villageTree |
+|  | Medium caliber magazine | ammo_clip_mediumCal |
+|  | Small caliber magazine | ammo_clip_smallCal |
+|  | Medium caliber bullet | ammo_single_mediumCal |
+|  | Pellet gun ammo | ammo_single_pellet |
+|  | Shotgun shells | ammo_single_shotgun |
+|  | 9v battery | battery9v |
+|  | Axe blade | axe_edge |
+|  | Shell | chitin |
+|  | Electronic parts | electronics |
+|  | Fabric | fabric |
+|  | Scrap metal | junk |
+|  | Nail | nail |
+|  | Pliers | pincers |
+|  | Metal pipe | pipe_metal |
+|  | Rag | rag |
+|  | Rope | rope |
+|  | Shovel blade | shovel_edge |
+|  | Spring | spring |
+|  | Tape | tape |
+|  | Toolbox | toolbox |
+|  | Welder | welder |
+|  | Wire | wire |
+|  | Board | wood |
+|  | Wooden logs | woodLog |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
