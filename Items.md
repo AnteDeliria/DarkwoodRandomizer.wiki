@@ -133,25 +133,25 @@
 |  | Bloodstained rock | rock_blood |
 |  | Blueprint | rocket_blueprint_01 |
 |  | Bloodstained rope | rope_journal |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Rubber boot. | rubber_boot |
+|  | Large screwdriver | screwdriver_epilog |
+|  | Shawl | shawl_sister_01 |
+|  | Tobacco | skrety_01 |
+|  | A note with a key attached to it. | swiecznik_01 |
+|  | Siphon | syfon |
+|  | Syringe | syringe_01 |
+|  | Thermometer | termometr |
+|  | Trophy | trophy_wolf |
+|  | The People's Tribune | trybuna_ludu_01 |
+|  | Medallion | twins_church_01 |
+|  | Medallion | twins_church_01_dream |
+|  | unitra_doctor_name | unitra_doctor |
+|  | Mushroom book | uzytek_z_grzybow_01 |
+|  | Violin | violin_old |
+|  | Invitation | wedding_invitation |
+|  | wedding_invitation_2_name | wedding_invitation_2 |
+|  | Tape | wedding_tape |
+|  | White dress | white_dress |
 |  |  |  |
 |  |  |  |
 |  |  |  |
