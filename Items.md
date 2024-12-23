@@ -177,36 +177,36 @@
 |  | Key | key_treeVillage_mainKey |
 |  | key_village_brother_key_01_name | key_village_brother_key_01 |
 |  | Key to Wolf's hideout | key_wolfmanHideout_01 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Bolt handle | firecraft_boltHandle |
+|  | Handgun frame | firecraft_handgunFrame |
+|  | Long barrel | firecraft_longBarrel |
+|  | Tubular magazine | firecraft_tubularMagazine |
+|  | Weapon parts | firecraft_weaponParts |
+|  | Assault rifle | weapon_assault_01_burst |
+|  | weapon_flamethrower_homeMade_name | weapon_flamethrower_homeMade |
+|  | weapon_flamethrower_military_name | weapon_flamethrower_military |
+|  | Pellet gun | weapon_pistol_01_pellet |
+|  | Pistol | weapon_pistol_02_semi |
+|  | Single-shot pistol | weapon_pistol_03_oneShot |
+|  | Pellet rifle | weapon_rifle_01_pellet |
+|  | Hunting rifle | weapon_rifle_02_boltAction |
+|  | Doble barrel shotgun | weapon_shotgun_01_breakAction_Double |
+|  | Pump action shotgun | weapon_shotgun_02_pumpAction |
+|  | Single shot shotgun | weapon_shotgun_03_singleShot |
+|  | weapon_shotgun_04_fullAuto_ZePSUTY_name | weapon_shotgun_04_fullAuto_ZePSUTY |
+|  | Homemade shotgun | weapon_shotgun_05_oneShot |
+|  | Submachine gun | weapon_submachine_01_full |
+|  | Axe | axe |
+|  | Knife | knife |
+|  | Pitchfork | pitchfork |
+|  | Board with nails | plank_nails |
+|  | Shovel | shovel |
+|  | Sickle | sickle |
+|  | Stick | stick |
+|  | Table leg | table_leg |
+|  | Table leg | table_leg2 |
+|  | Table leg | table_leg_oneChance |
+|  | Torch | torch |
 |  |  |  |
 |  |  |  |
 |  |  |  |
