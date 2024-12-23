@@ -115,14 +115,14 @@
 |  | Note with a key | note_wilk_klucz |
 |  | note_wolfman_stolenItems_name | note_wolfman_stolenItems |
 |  | Christmas card | note_xmass |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Hot soup | obiadek |
+|  | A photo of 3 boys | photo_brothers |
+|  | Photo | photo_burnedCottage_01 |
+|  | Photo | photo_burnedCottage_02 |
+|  | Photo of the Doctor | photo_doctor |
+|  | Photo | photo_forest_dog |
+|  | Photo | photo_forest_redneck_01 |
+|  | Photo | photo_forest_redneck_02 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
