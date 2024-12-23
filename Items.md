@@ -92,22 +92,22 @@
 |  | Torn page from a journal #3 | note_kapelusznik_03 |
 |  | Note - desertion #1 | note_macius_1 |
 |  | Note - desertion #2 | note_macius_2 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  |  | note_mail |
+|  |  | note_mail_2 |
+|  |  | note_nightGiftMushroom_01 |
+|  |  | note_pigshed_02 |
+|  |  | note_pigshed_flyer |
+|  |  | note_przyjaciolka_wolf_01 |
+|  |  | note_psalm91 |
+|  |  | note_radioTower_01 |
+|  |  | note_radioTower_02 |
+|  |  | note_rozdarteOpakowaniePapierosow |
+|  |  | note_shadowarmor_01 |
+|  |  | note_signs_01 |
+|  |  | note_snail_journal_01 |
+|  |  | note_snail_junk_01 |
+|  |  | note_snail_numbers_01 |
+|  |  | note_theThree |
 |  |  |  |
 |  |  |  |
 |  |  |  |
