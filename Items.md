@@ -207,6 +207,64 @@
 |  | Table leg | table_leg2 |
 |  | Table leg | table_leg_oneChance |
 |  | Torch | torch |
+|  | Acid pill | acid |
+|  | Alcohol | alcohol |
+|  | Bandages | bandages |
+|  | Bandages with alcohol | bandages_alcohol |
+|  | Bread | bread |
+|  | Chicken egg | chicken_egg |
+|  | Red egg | chicken_egg_red |
+|  | Dead rat | dead_rat |
+|  | Fish | fish |
+|  | Embryo | lifePotion |
+|  | Pill | pills |
+|  | Pill | pills_02 |
+|  | Potato | potato_01 |
+|  | Jar of meat | soup_01 |
+|  | Book | book |
+|  | Apple | home_apple |
+|  | Detergent | home_chemical_bottle_01 |
+|  | Detergent | home_chemical_bottle_02 |
+|  | Spray can | home_chemical_spray_01 |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
