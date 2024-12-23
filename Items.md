@@ -226,23 +226,23 @@
 |  | Detergent | home_chemical_bottle_01 |
 |  | Detergent | home_chemical_bottle_02 |
 |  | Spray can | home_chemical_spray_01 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Clothes | home_clothes |
+|  | Money | home_money |
+|  | Pear | home_pear |
+|  | Scissors | home_scissor |
+|  | Sweater | home_shirt |
+|  | Towel | home_towel |
+|  | Red potion | healthUpgrade |
+|  | Odd stone | playerUpgradeIngredient |
+|  | Gray potion | staminaUpgrade |
+|  | Workbench upgrade | workbenchUpgrade_01 |
+|  | Workbench upgrade | workbenchUpgrade_02 |
+|  | Workbench upgrade | workbenchUpgrade_03 |
+|  | Workbench upgrade | workbenchUpgrade_04 |
+|  | Workbench upgrade | workbenchUpgrade_05 |
+|  | Workbench upgrade | workbenchUpgrade_06 |
+|  | Workbench upgrade | workbenchUpgrade_07 |
+|  | Workbench upgrade | workbenchUpgrade_08 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
