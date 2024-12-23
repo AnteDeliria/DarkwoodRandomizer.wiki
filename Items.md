@@ -243,18 +243,18 @@
 |  | Workbench upgrade | workbenchUpgrade_06 |
 |  | Workbench upgrade | workbenchUpgrade_07 |
 |  | Workbench upgrade | workbenchUpgrade_08 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Odd meat | exp_bio2_meat_mutated |
+|  | Large odd mushroom | exp_bio2_mushroom_01 |
+|  | Large odd mushroom | exp_bio2_nightMushroom_01 |
+|  | Odd meat | exp_bio3_meat_mutated |
+|  | Large odd mushroom | exp_bio3_mushroom_meat_01 |
+|  | Large odd mushroom | exp_bio3_nightMushroom_01 |
+|  | Insect | exp_cockroach_mutated |
+|  | exp_epickiEXP_name | exp_epickiEXP |
+|  | Odd meat | exp_meat_mutated |
+|  | Odd-looking mushroom | exp_mushroom |
+|  | Odd-looking, glowing mushroom | exp_nightMushroom |
+|  | ? | exp_piskle |
 |  |  |  |
 |  |  |  |
 |  |  |  |
