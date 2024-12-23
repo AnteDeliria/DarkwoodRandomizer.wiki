@@ -152,31 +152,31 @@
 |  | wedding_invitation_2_name | wedding_invitation_2 |
 |  | Tape | wedding_tape |
 |  | White dress | white_dress |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Twisted key | box_church_key |
+|  | key_21_name | key_21 |
+|  | Key to the underground | key_21_clone |
+|  | Key to the burned house | key_act1_biom3 |
+|  | Key covered in chicken feces | key_baba_sister |
+|  | Chest key | key_big_farm_02_shed |
+|  | Key from the burned cottage | key_border_burnedCottage |
+|  | Big, metal key | key_bunker_01_prologue |
+|  | Key to the underground | key_bunker_act1 |
+|  | Key to a train car | key_doctorHideout |
+|  | Key | key_dream_tutorial |
+|  | Room key | key_elephant_son_01 |
+|  | Bedroom key | key_epilog_sypialnia |
+|  | key_epilog_wyjscieZpokoju_name | key_epilog_wyjscieZpokoju |
+|  | Small key to a stash | key_med_cottage_tree_01_container |
+|  | Mushroom Granny key | key_mushroomGranny_boy_01 |
+|  | Rusty key | key_outside_doctor_01_rozwalonyDom |
+|  | Cellar key | key_outside_village_ch1_cottage01_underground_01 |
+|  | Old key to the radio tower | key_radioTower_01 |
+|  | Sawmill key | key_sawmill |
+|  | Shed key | key_snail_01 |
+|  | Key on a keyring | key_treeVillage_granny_01 |
+|  | Key | key_treeVillage_mainKey |
+|  | key_village_brother_key_01_name | key_village_brother_key_01 |
+|  | Key to Wolf's hideout | key_wolfmanHideout_01 |
 |  |  |  |
 |  |  |  |
 |  |  |  |
