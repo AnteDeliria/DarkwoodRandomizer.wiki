@@ -108,13 +108,13 @@
 |  | Note | note_snail_junk_01 |
 |  | Note | note_snail_numbers_01 |
 |  | Weird drawing | note_theThree |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Note from the truck | note_truck_01 |
+|  | Food inventory | note_villageTree_foodsupplies_01 |
+|  | Note about walls of trees | note_wallOfTrees_01 |
+|  | Note about the bundle of roots | note_wiazki_01 |
+|  | Note with a key | note_wilk_klucz |
+|  | note_wolfman_stolenItems_name | note_wolfman_stolenItems |
+|  | Christmas card | note_xmass |
 |  |  |  |
 |  |  |  |
 |  |  |  |
