@@ -1,43 +1,43 @@
 | Image | Item Name | Item ID |
 | --- | --- | --- |
-|  | Scribbles | aw_artur_drawings |
-|  | Grzegorz | aw_grzegorz |
-|  | Family photo | aw_gutek |
-|  | Ivanka | aw_ivanka |
-|  | Karolina | aw_karolina |
-|  | Killerfriend | aw_killerfriend |
-|  | Drawings | aw_kuba |
-|  | Maciek | aw_maciek |
-|  | Marcin | aw_marcin |
-|  | Mazyrun | aw_mazyrun |
-|  | Mugetron and Lisica | aw_mugelisica |
-|  | Mugetron and Lisica | aw_mugelisica_2 |
-|  | Null Winter | aw_nullwinter |
-|  | Piotrek | aw_piotrek |
-|  | My medical book | book_wiedza_lekarska_01 |
-|  | Doctor's notes | book_wiedza_lekarska_02 |
-|  | Burned book | book_wiedza_lekarska_02_burned |
-|  | Strange box | box_church |
-|  | Drawings from the box | box_church_drawings |
-|  | Strange box | box_church_escaped |
-|  | Strange box | box_church_killedChomper |
-|  | Bullet | bullet |
-|  | Chicken head | chicken_head_wolf_01 |
-|  | Pack of cigarettes | cigarettes_klubowe |
-|  | Pack of cigarettes | cigarettes_klubowe2 |
-|  | Rusty iron cowbell | cowbell_01 |
-|  | Iron cowbell | cowbell_02 |
-|  | Cross | cross_01_c |
-|  | Cross | cross_03 |
-|  | Doctor's note | doctor_note_baba_01 |
-|  | Destroyed photo | doctor_photo |
-|  | Torn photo | doctor_wife_photo |
-|  | Doll | doll_01 |
-|  | Doll | doll_02 |
-|  | Plastic chick | drewniana_kurka |
-|  | Bloodstained plastic chick | drewniana_kurka_blood |
-|  | Plastic chick | drewniana_kurka_dream |
-|  | Plastic chickens | drewniane_kurki |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_artur_drawings.png) | Scribbles | aw_artur_drawings |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_grzegorz.png) | Grzegorz | aw_grzegorz |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_gutek.png) | Family photo | aw_gutek |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_ivanka.png) | Ivanka | aw_ivanka |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_karolina.png) | Karolina | aw_karolina |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_killerfriend.png) | Killerfriend | aw_killerfriend |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_kuba.png) | Drawings | aw_kuba |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_maciek.png) | Maciek | aw_maciek |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_marcin.png) | Marcin | aw_marcin |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_mazyrun.png) | Mazyrun | aw_mazyrun |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_mugelisica.png) | Mugetron and Lisica | aw_mugelisica |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_mugelisica_2.png) | Mugetron and Lisica | aw_mugelisica_2 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_nullwinter.png) | Null Winter | aw_nullwinter |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/aw_piotrek.png) | Piotrek | aw_piotrek |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/book_wiedza_lekarska_01.png) | My medical book | book_wiedza_lekarska_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/book_wiedza_lekarska_02.png) | Doctor's notes | book_wiedza_lekarska_02 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/book_wiedza_lekarska_02_burned.png) | Burned book | book_wiedza_lekarska_02_burned |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/box_church.png) | Strange box | box_church |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/box_church_drawings.png) | Drawings from the box | box_church_drawings |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/box_church_escaped.png) | Strange box | box_church_escaped |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/box_church_killedChomper.png) | Strange box | box_church_killedChomper |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bullet.png) | Bullet | bullet |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chicken_head_wolf_01.png) | Chicken head | chicken_head_wolf_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cigarettes_klubowe.png) | Pack of cigarettes | cigarettes_klubowe |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cigarettes_klubowe2.png) | Pack of cigarettes | cigarettes_klubowe2 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cowbell_01.png) | Rusty iron cowbell | cowbell_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cowbell_02.png) | Iron cowbell | cowbell_02 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cross_01_c.png) | Cross | cross_01_c |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cross_03.png) | Cross | cross_03 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/doctor_note_baba_01.png) | Doctor's note | doctor_note_baba_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/doctor_photo.png) | Destroyed photo | doctor_photo |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/doctor_wife_photo.png) | Torn photo | doctor_wife_photo |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/doll_01.png) | Doll | doll_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/doll_02.png) | Doll | doll_02 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/drewniana_kurka.png) | Plastic chick | drewniana_kurka |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/drewniana_kurka_blood.png) | Bloodstained plastic chick | drewniana_kurka_blood |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/drewniana_kurka_dream.png) | Plastic chick | drewniana_kurka_dream |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/drewniane_kurki.png) | Plastic chickens | drewniane_kurki |
 |  | Painting from 1972 | grannyPainting_01 |
 |  | Painting from 1973 | grannyPainting_02 |
 |  | Painting from 1978 | grannyPainting_03 |
@@ -152,7 +152,7 @@
 |  | wedding_invitation_2_name | wedding_invitation_2 |
 |  | Tape | wedding_tape |
 |  | White dress | white_dress |
-|  | Twisted key | box_church_key |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/box_church_key.png) | Twisted key | box_church_key |
 |  | key_21_name | key_21 |
 |  | Key to the underground | key_21_clone |
 |  | Key to the burned house | key_act1_biom3 |
@@ -196,7 +196,7 @@
 |  | weapon_shotgun_04_fullAuto_ZePSUTY_name | weapon_shotgun_04_fullAuto_ZePSUTY |
 |  | Homemade shotgun | weapon_shotgun_05_oneShot |
 |  | Submachine gun | weapon_submachine_01_full |
-|  | Axe | axe |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/axe.png) | Axe | axe |
 |  | Knife | knife |
 |  | Pitchfork | pitchfork |
 |  | Board with nails | plank_nails |
@@ -207,21 +207,22 @@
 |  | Table leg | table_leg2 |
 |  | Table leg | table_leg_oneChance |
 |  | Torch | torch |
-|  | Acid pill | acid |
-|  | Alcohol | alcohol |
-|  | Bandages | bandages |
-|  | Bandages with alcohol | bandages_alcohol |
-|  | Bread | bread |
-|  | Chicken egg | chicken_egg |
-|  | Red egg | chicken_egg_red |
-|  | Dead rat | dead_rat |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/acid.png) | Acid pill | acid |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/alcohol.png) | Alcohol | alcohol |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/antidote_poison.png) | Antidote | antidote_poison |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bandages.png) | Bandages | bandages |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bandages_alcohol.png) | Bandages with alcohol | bandages_alcohol |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bread.png) | Bread | bread |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chicken_egg.png) | Chicken egg | chicken_egg |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chicken_egg_red.png) | Red egg | chicken_egg_red |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/dead_rat.png) | Dead rat | dead_rat |
 |  | Fish | fish |
 |  | Embryo | lifePotion |
 |  | Pill | pills |
 |  | Pill | pills_02 |
 |  | Potato | potato_01 |
 |  | Jar of meat | soup_01 |
-|  | Book | book |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/book.png) | Book | book |
 |  | Apple | home_apple |
 |  | Detergent | home_chemical_bottle_01 |
 |  | Detergent | home_chemical_bottle_02 |
@@ -268,15 +269,15 @@
 |  | Map | map_radioTower |
 |  | Map | map_trainWreck |
 |  | Map | map_villageTree |
-|  | Medium caliber magazine | ammo_clip_mediumCal |
-|  | Small caliber magazine | ammo_clip_smallCal |
-|  | Medium caliber bullet | ammo_single_mediumCal |
-|  | Pellet gun ammo | ammo_single_pellet |
-|  | Shotgun shells | ammo_single_shotgun |
-|  | 9v battery | battery9v |
-|  | Axe blade | axe_edge |
-|  | Shell | chitin |
-|  | Electronic parts | electronics |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/ammo_clip_mediumCal.png) | Medium caliber magazine | ammo_clip_mediumCal |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/ammo_clip_smallCal.png) | Small caliber magazine | ammo_clip_smallCal |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/ammo_single_mediumCal.png) | Medium caliber bullet | ammo_single_mediumCal |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/ammo_single_pellet.png) | Pellet gun ammo | ammo_single_pellet |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/ammo_single_shotgun.png) | Shotgun shells | ammo_single_shotgun |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/battery9v.png) | 9v battery | battery9v |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/axe_edge.png) | Axe blade | axe_edge |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chitin.png) | Shell | chitin |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/electronics.png) | Electronic parts | electronics |
 |  | Fabric | fabric |
 |  | Scrap metal | junk |
 |  | Nail | nail |
@@ -292,16 +293,16 @@
 |  | Wire | wire |
 |  | Board | wood |
 |  | Wooden logs | woodLog |
-|  | Antlers | antler |
-|  | Tree bark | bark_01 |
-|  | Warm blanket | blanket_sister |
-|  | Bone | bone |
-|  | Bucket | bucket |
-|  | Cassette tape | cassette |
-|  | Chewed-up cassette | cassette_dream_tut |
-|  | chemical_bottle_01_name | chemical_bottle_01 |
-|  | Chicken head | chicken_head |
-|  | Cross | cross_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/antler.png) | Antlers | antler |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bark_01.png) | Tree bark | bark_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/blanket_sister.png) | Warm blanket | blanket_sister |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bone.png) | Bone | bone |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bucket.png) | Bucket | bucket |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cassette.png) | Cassette tape | cassette |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cassette_dream_tut.png) | Chewed-up cassette | cassette_dream_tut |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chemical_bottle_01.png) | chemical_bottle_01_name | chemical_bottle_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chicken_head.png) | Chicken head | chicken_head |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cross_01.png) | Cross | cross_01 |
 |  | Gas mask | gasmask |
 |  | Partly digested ear | gps_ear |
 |  | Partly digested finger | gps_finger |
@@ -337,7 +338,7 @@
 |  | Small wheels | wheelsSmall |
 |  | Camera | zenit |
 |  | Camera | zenit_mud |
-|  | Light armor | armor_light |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/armor_light.png) | Light armor | armor_light |
 |  | Flashlight | flashlight |
 |  | Military flashlight | flashlight_02 |
 |  | flashlight_rechargable_name | flashlight_rechargable |
@@ -346,11 +347,11 @@
 |  | Inventory upgrade | invPlus_01 |
 |  | Lantern | lantern |
 |  | Watch | watch |
-|  | Exploding barrel | barrelExploding |
-|  | Bear trap | beartrap |
-|  | Bottle | bottle |
-|  | Broken glass | brokenGlass |
-|  | Chain trap | chainTrap |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/barrelExploding.png) | Exploding barrel | barrelExploding |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/beartrap.png) | Bear trap | beartrap |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/bottle.png) | Bottle | bottle |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/brokenGlass.png) | Broken glass | brokenGlass |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chainTrap.png) | Chain trap | chainTrap |
 |  | fartPillow_name | fartPillow |
 |  | Gas tank | gasBottle |
 |  | Flare | flare |
@@ -361,9 +362,9 @@
 |  | Molotov cocktail | molotov |
 |  | noiseLure_name | noiseLure |
 |  | Stone | stone |
-|  | Cable | cable |
-|  | Chain | chain_well |
-|  | Compressor parts | compressor_parts_01 |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/cable.png) | Cable | cable |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/chain_well.png) | Chain | chain_well |
+| ![](https://github.com/AnteDeliria/DarkwoodRandomizer/blob/1ae1b70727579b24595a27d4b8c8e3c0b6b757a6/Images/Items/compressor_parts_01.png) | Compressor parts | compressor_parts_01 |
 |  | Bloodied hat | hat_brother |
 |  | Drawing | note_musicianCard1 |
 |  | Empty oxygen tank | oxygenTank_empty |
