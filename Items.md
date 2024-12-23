@@ -123,16 +123,16 @@
 |  | Photo | photo_forest_dog |
 |  | Photo | photo_forest_redneck_01 |
 |  | Photo | photo_forest_redneck_02 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Photo of the sow | photo_karmiciel |
+|  | Photo of a family | photo_mushroomGranny |
+|  | Photo of a road | photo_roadToHome |
+|  | Ping-pong ball | pingpong_01 |
+|  | Bike bell | porterWhistle_note |
+|  | Damaged short-wave radio | radio_small_01 |
+|  | Weird short-wave radio | radio_small_01c |
+|  | Bloodstained rock | rock_blood |
+|  | Blueprint | rocket_blueprint_01 |
+|  | Bloodstained rope | rope_journal |
 |  |  |  |
 |  |  |  |
 |  |  |  |
