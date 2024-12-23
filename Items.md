@@ -255,19 +255,19 @@
 |  | Odd-looking mushroom | exp_mushroom |
 |  | Odd-looking, glowing mushroom | exp_nightMushroom |
 |  | ? | exp_piskle |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Map | map |
+|  | Map of the forest | map_bio2 |
+|  | Map of the old woods | map_bio3 |
+|  | Map | map_borderBurned |
+|  | Map | map_doctor_ch2 |
+|  | Map | map_doctorEntrance |
+|  | Map | map_dziury |
+|  | Map | map_mushrooms |
+|  | Map | map_pigShed |
+|  | Map | map_piotrekPigsheds |
+|  | Map | map_radioTower |
+|  | Map | map_trainWreck |
+|  | Map | map_villageTree |
 |  |  |  |
 |  |  |  |
 |  |  |  |
