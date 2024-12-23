@@ -96,17 +96,17 @@
 |  | note_mail_2_name | note_mail_2 |
 |  | Mushroom note | note_nightGiftMushroom_01 |
 |  | Madman's scribblings. | note_pigshed_02 |
-|  |  | note_pigshed_flyer |
-|  |  | note_przyjaciolka_wolf_01 |
-|  |  | note_psalm91 |
-|  |  | note_radioTower_01 |
-|  |  | note_radioTower_02 |
-|  |  | note_rozdarteOpakowaniePapierosow |
-|  |  | note_shadowarmor_01 |
-|  |  | note_signs_01 |
-|  |  | note_snail_journal_01 |
-|  |  | note_snail_junk_01 |
-|  |  | note_snail_numbers_01 |
+|  | Flyer | note_pigshed_flyer |
+|  | Note from the Wolf | note_przyjaciolka_wolf_01 |
+|  | Scrap of paper | note_psalm91 |
+|  | Journal from the radio tower | note_radioTower_01 |
+|  | Journal from the radio tower #2 | note_radioTower_02 |
+|  | Cigarette pack | note_rozdarteOpakowaniePapierosow |
+|  | Note about the black shell | note_shadowarmor_01 |
+|  | A note with a photo of signs | note_signs_01 |
+|  | Note | note_snail_journal_01 |
+|  | Note | note_snail_junk_01 |
+|  | Note | note_snail_numbers_01 |
 |  | Weird drawing | note_theThree |
 |  |  |  |
 |  |  |  |
