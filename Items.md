@@ -337,19 +337,41 @@
 |  | Small wheels | wheelsSmall |
 |  | Camera | zenit |
 |  | Camera | zenit_mud |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | Light armor | armor_light |
+|  | Flashlight | flashlight |
+|  | Military flashlight | flashlight_02 |
+|  | flashlight_rechargable_name | flashlight_rechargable |
+|  | Gasoline | gasoline |
+|  | Hotbar upgrade | hotbarPlus_01 |
+|  | Inventory upgrade | invPlus_01 |
+|  | Lantern | lantern |
+|  | Watch | watch |
+|  | Exploding barrel | barrelExploding |
+|  | Bear trap | beartrap |
+|  | Bottle | bottle |
+|  | Broken glass | brokenGlass |
+|  | Chain trap | chainTrap |
+|  | fartPillow_name | fartPillow |
+|  | Gas tank | gasBottle |
+|  | Flare | flare |
+|  | Gas bottle | gasBomb |
+|  | Matchstick | matchstick |
+|  | Meat | meat |
+|  | Soporific meat | meat_soporific |
+|  | Molotov cocktail | molotov |
+|  | noiseLure_name | noiseLure |
+|  | Stone | stone |
+|  | Cable | cable |
+|  | Chain | chain_well |
+|  | Compressor parts | compressor_parts_01 |
+|  | Bloodied hat | hat_brother |
+|  | Drawing | note_musicianCard1 |
+|  | Empty oxygen tank | oxygenTank_empty |
+|  | Oxygen tank | oxygenTank_full |
+|  | Battery | piotrek_parts_1 |
+|  | Fan belt | piotrek_parts_2 |
+|  | Tire | piotrek_parts_3 |
+|  | Exhaust pipe | piotrek_parts_4 |
+|  | Rearview mirror | piotrek_parts_5 |
+|  | Steering wheel | piotrek_parts_6 |
+|  | Violin | violin |
